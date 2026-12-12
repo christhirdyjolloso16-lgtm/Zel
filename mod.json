@@ -1,0 +1,36 @@
+{
+    "geode": "6.1.0",
+    "gd": {
+        "win": "2.2091",
+        "android": "2.2091"
+    },
+    "id": "basu.zel",
+    "name": "Zel",
+    "version": "v1.1.0",
+    "developer": "Basu",
+    "description": "Early taps are remembered until you can jump.",
+    "settings": {
+        "enabled": {
+            "type": "bool",
+            "name": "Buffer on",
+            "default": true
+        },
+        "predict": {
+            "type": "bool",
+            "name": "Prediction",
+            "default": true
+        },
+        "window-ms": {
+            "type": "int",
+            "name": "Buffer window (ms)",
+            "default": 100,
+            "min": 10,
+            "max": 300
+        }
+    },
+    "resources": {
+        "files": [
+            "logo.png"
+        ]
+    }
+}
